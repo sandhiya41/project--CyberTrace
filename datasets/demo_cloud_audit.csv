@@ -1,0 +1,12 @@
+timestamp,source_ip,username,system,action,status,bytes_transferred,resource,details
+2026-12-10T10:05:11Z,10.0.14.22,analyst_maya,iam-portal-01,login,success,1240,/api/session,Synthetic demo: Normal morning MFA sign-in from corporate VPN
+2026-12-10T13:18:45Z,10.0.14.35,dev_liam,git-runner-01,file_read,success,45200,/repos/core-api/README.md,Synthetic demo: Routine repository read
+2026-12-11T01:41:02Z,203.0.113.77,fin_admin,iam-portal-01,login,failed,512,/api/login,Synthetic demo: Invalid password attempt outside normal hours
+2026-12-11T01:41:19Z,203.0.113.77,fin_admin,iam-portal-01,login,failed,512,/api/login,Synthetic demo: Invalid password attempt
+2026-12-11T01:41:35Z,203.0.113.77,fin_admin,iam-portal-01,login,failed,512,/api/login,Synthetic demo: Invalid password attempt
+2026-12-11T01:41:52Z,203.0.113.77,fin_admin,iam-portal-01,login,failed,512,/api/login,Synthetic demo: Invalid password attempt
+2026-12-11T01:42:08Z,203.0.113.77,fin_admin,iam-portal-01,login,failed,512,/api/login,Synthetic demo: Invalid password attempt
+2026-12-11T01:42:40Z,203.0.113.77,fin_admin,iam-portal-01,login,success,2180,/api/login,Synthetic demo: Password accepted after repeated failures from external IP
+2026-12-11T01:44:12Z,203.0.113.77,fin_admin,iam-portal-01,privilege_escalation,success,980,/iam/roles/assign,Synthetic demo: Assigned GlobalAdministrator role to temp_sync_user
+2026-12-11T01:46:30Z,203.0.113.77,temp_sync_user,vault-db-03,file_access,success,184320,/exports/payroll_q4_archive.csv,Synthetic demo: Sensitive financial export accessed
+2026-12-11T01:49:55Z,203.0.113.77,temp_sync_user,vault-db-03,outbound_transfer,success,314572800,https://198.51.100.144/upload,Synthetic demo: Large outbound upload to unverified external host

@@ -1,0 +1,28 @@
+# Python & Virtual Environment
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node & Frontend Build
+frontend/node_modules/
+frontend/dist/
+
+# Environment & Secrets
+.env
+*.env.local
+
+# Database & Runtime Evidence / Reports
+backend/*.db
+backend/instance/
+backend/uploads/*
+!backend/uploads/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Logs & OS Files
+*.log
+!datasets/*.log
+.DS_Store
+Thumbs.db

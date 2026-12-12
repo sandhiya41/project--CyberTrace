@@ -1,0 +1,91 @@
+[
+  {
+    "synthetic_demo": true,
+    "timestamp": "2026-12-11T08:30:00Z",
+    "source_ip": "10.0.12.44",
+    "username": "ops_nina",
+    "system": "workstation-19",
+    "event_type": "login",
+    "status": "success",
+    "resource": "InteractiveLogon",
+    "message": "Normal user workstation logon during business hours"
+  },
+  {
+    "synthetic_demo": true,
+    "timestamp": "2026-12-11T04:12:10Z",
+    "source_ip": "192.0.2.99",
+    "username": "helpdesk_svc",
+    "system": "app-srv-04",
+    "event_type": "login",
+    "status": "failed",
+    "resource": "RDP",
+    "message": "Multiple failed RDP authentication attempts detected"
+  },
+  {
+    "synthetic_demo": true,
+    "timestamp": "2026-12-11T04:13:05Z",
+    "source_ip": "192.0.2.99",
+    "username": "helpdesk_svc",
+    "system": "app-srv-04",
+    "event_type": "login",
+    "status": "failed",
+    "resource": "RDP",
+    "message": "Multiple failed RDP authentication attempts detected"
+  },
+  {
+    "synthetic_demo": true,
+    "timestamp": "2026-12-11T04:13:45Z",
+    "source_ip": "192.0.2.99",
+    "username": "helpdesk_svc",
+    "system": "app-srv-04",
+    "event_type": "login",
+    "status": "failed",
+    "resource": "RDP",
+    "message": "Multiple failed RDP authentication attempts detected"
+  },
+  {
+    "synthetic_demo": true,
+    "timestamp": "2026-12-11T04:14:22Z",
+    "source_ip": "192.0.2.99",
+    "username": "helpdesk_svc",
+    "system": "app-srv-04",
+    "event_type": "login",
+    "status": "success",
+    "resource": "RDP",
+    "message": "Unusual off-hours RDP login succeeded from external IP 192.0.2.99"
+  },
+  {
+    "synthetic_demo": true,
+    "timestamp": "2026-12-11T04:15:30Z",
+    "source_ip": "192.0.2.99",
+    "username": "helpdesk_svc",
+    "system": "app-srv-04",
+    "event_type": "privilege_escalation",
+    "status": "success",
+    "resource": "LocalAdministrators",
+    "message": "powershell.exe -EncodedCommand executed net localgroup administrators helpdesk_svc /add"
+  },
+  {
+    "synthetic_demo": true,
+    "timestamp": "2026-12-11T04:18:10Z",
+    "source_ip": "10.0.20.4",
+    "username": "helpdesk_svc",
+    "system": "file-srv-02",
+    "event_type": "file_access",
+    "status": "success",
+    "resource": "\\\\file-srv-02\\secrets\\api_keys.kdbx",
+    "message": "Unusual cross-server access to credential vault file"
+  },
+  {
+    "synthetic_demo": true,
+    "timestamp": "2026-12-11T04:20:44Z",
+    "source_ip": "10.0.20.4",
+    "username": "helpdesk_svc",
+    "system": "file-srv-02",
+    "event_type": "network_activity",
+    "status": "completed",
+    "bytes_transferred": 268435456,
+    "resource": "203.0.113.210:4444",
+    "message": "Suspicious outbound encrypted stream of 256MB to external IP 203.0.113.210"
+  }
+]

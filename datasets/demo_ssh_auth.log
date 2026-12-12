@@ -1,0 +1,21 @@
+# SYNTHETIC DEMONSTRATION DATASET - CyberTrace Forensics Lab (Not real production logs)
+2026-12-10T09:12:04Z auth-srv-01 sshd[4102]: Accepted publickey for analyst_maya from 10.0.14.22 port 51204 ssh2
+2026-12-10T09:45:18Z auth-srv-01 sudo: analyst_maya : TTY=pts/0 ; PWD=/home/analyst_maya ; USER=root ; COMMAND=/usr/bin/journalctl -n 50
+2026-12-10T11:03:41Z auth-srv-01 sshd[4390]: Accepted publickey for dev_liam from 10.0.14.35 port 54012 ssh2
+2026-12-10T14:22:09Z web-gateway-02 sshd[5011]: Accepted password for ops_nina from 10.0.15.10 port 49821 ssh2
+2026-12-11T02:58:11Z auth-srv-01 sshd[8810]: Failed password for invalid user admin from 185.220.101.47 port 41002 ssh2
+2026-12-11T02:58:24Z auth-srv-01 sshd[8812]: Failed password for invalid user admin from 185.220.101.47 port 41019 ssh2
+2026-12-11T02:58:39Z auth-srv-01 sshd[8814]: Failed password for root from 185.220.101.47 port 41055 ssh2
+2026-12-11T02:58:52Z auth-srv-01 sshd[8817]: Failed password for root from 185.220.101.47 port 41088 ssh2
+2026-12-11T02:59:08Z auth-srv-01 sshd[8821]: Failed password for root from 185.220.101.47 port 41120 ssh2
+2026-12-11T02:59:21Z auth-srv-01 sshd[8825]: Failed password for svc_backup from 185.220.101.47 port 41145 ssh2
+2026-12-11T02:59:35Z auth-srv-01 sshd[8829]: Failed password for svc_backup from 185.220.101.47 port 41177 ssh2
+2026-12-11T02:59:50Z auth-srv-01 sshd[8834]: Failed password for svc_backup from 185.220.101.47 port 41201 ssh2
+2026-12-11T03:00:12Z auth-srv-01 sshd[8840]: Failed password for svc_backup from 185.220.101.47 port 41234 ssh2
+2026-12-11T03:00:29Z auth-srv-01 sshd[8844]: Failed password for svc_backup from 185.220.101.47 port 41268 ssh2
+2026-12-11T03:01:14Z auth-srv-01 sshd[8851]: Accepted password for svc_backup from 185.220.101.47 port 41312 ssh2
+2026-12-11T03:02:47Z auth-srv-01 sudo: svc_backup : TTY=pts/2 ; PWD=/home/svc_backup ; USER=root ; COMMAND=/bin/bash -c usermod -aG sudo svc_backup
+2026-12-11T03:04:15Z auth-srv-01 auditd[902]: FILE_ACCESS user=svc_backup src_ip=185.220.101.47 target=/etc/shadow action=READ status=SUCCESS
+2026-12-11T03:06:03Z db-node-01 auditd[914]: FILE_ACCESS user=svc_backup src_ip=185.220.101.47 target=/var/backups/customer_records_2026.sql.gz action=READ status=SUCCESS
+2026-12-11T03:08:40Z db-node-01 netmon[1102]: OUTBOUND_TRANSFER user=svc_backup src_ip=10.0.20.15 dst_ip=198.51.100.88 dst_port=8443 protocol=HTTPS bytes=505413632 action=DATA_TRANSFER status=COMPLETED
+2026-12-11T03:11:05Z db-node-01 auditd[930]: LOG_CLEAR user=svc_backup src_ip=185.220.101.47 target=/var/log/auth.log.1 action=TRUNCATE status=ATTEMPTED
