@@ -3,10 +3,30 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    min-width: 320px;
+    background-color: #050814;
+  }
+
   body {
+    min-width: 320px;
+    min-height: 100vh;
+    overflow-x: hidden;
     background-color: #050814;
     color: #f1f5f9;
     font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  img, svg, video, canvas {
+    max-width: 100%;
+  }
+
+  button, input, select, textarea {
+    touch-action: manipulation;
   }
 }
 
@@ -67,4 +87,75 @@
   background: rgba(10, 16, 38, 0.9) !important;
   border: 1px solid rgba(56, 189, 248, 0.2) !important;
   border-radius: 8px !important;
+}
+
+@media (max-width: 639px) {
+  body {
+    font-size: 15px;
+  }
+
+  header .cybertrace-logo-tagline {
+    display: none;
+  }
+
+  main {
+    width: 100%;
+  }
+
+  button, a[role='button'] {
+    min-height: 44px;
+  }
+
+  input, select, textarea {
+    min-height: 44px;
+    font-size: 16px !important;
+  }
+
+  [class*='overflow-x-auto'] {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  table {
+    min-width: 620px;
+  }
+
+  .recharts-wrapper,
+  .recharts-responsive-container,
+  .react-flow {
+    max-width: 100%;
+  }
+
+  .react-flow__minimap {
+    display: none;
+  }
+
+  .react-flow__controls {
+    left: 8px !important;
+    bottom: 8px !important;
+  }
+}
+
+@media (max-width: 1023px) {
+  /* Keep mobile and tablet dashboard pages inside the viewport. */
+  #root,
+  #root > div {
+    max-width: 100%;
+  }
+
+  main {
+    min-width: 0;
+  }
+
+  .fixed.inset-0 .glass-card {
+    max-height: 88vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }

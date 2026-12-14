@@ -87,9 +87,9 @@ export default function LandingPage({ isAuthenticated }) {
     <div className="min-h-screen bg-[#050814] cyber-grid-bg text-slate-100">
       {/* Top Navbar */}
       <header className="sticky top-0 z-30 glass-panel border-b border-cyan-500/15">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 py-3 sm:py-4 flex items-center justify-between gap-2">
           <CyberTraceLogo showTagline />
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2 sm:gap-3">
             {isAuthenticated ? (
               <Link
                 to="/dashboard"

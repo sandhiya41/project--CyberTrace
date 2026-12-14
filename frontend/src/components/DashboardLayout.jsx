@@ -123,8 +123,8 @@ export default function DashboardLayout({
       {/* Main Content Area */}
       <div className="flex-1 flex flex-col min-w-0">
         {/* Top Bar */}
-        <header className="sticky top-0 z-20 glass-panel border-b border-cyan-500/15 px-4 lg:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-3 min-w-0">
+        <header className="sticky top-0 z-20 glass-panel border-b border-cyan-500/15 px-3 sm:px-4 lg:px-6 py-3 flex flex-wrap items-center justify-between gap-2 sm:gap-3">
+          <div className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1">
             <button
               className="lg:hidden p-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-300"
               onClick={() => setSidebarOpen(true)}
@@ -153,11 +153,11 @@ export default function DashboardLayout({
             </div>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 w-full sm:w-auto">
             <select
               value={demoDataset}
               onChange={(e) => setDemoDataset(e.target.value)}
-              className="bg-slate-900/90 border border-slate-700/80 rounded-lg px-2.5 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-violet-400"
+              className="min-w-0 flex-1 sm:flex-none bg-slate-900/90 border border-slate-700/80 rounded-lg px-2.5 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-violet-400"
               aria-label="Demo dataset preset"
             >
               <option value="ssh">SSH Intrusion Demo</option>
@@ -167,7 +167,7 @@ export default function DashboardLayout({
             <button
               onClick={() => onRunDemo(demoDataset)}
               disabled={demoLoading}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-violet-600/80 to-cyan-600/80 hover:from-violet-500 hover:to-cyan-500 text-white border border-cyan-400/30 shadow-glow transition disabled:opacity-60"
+              className="inline-flex items-center justify-center gap-1.5 px-3 py-2 sm:py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-violet-600/80 to-cyan-600/80 hover:from-violet-500 hover:to-cyan-500 text-white border border-cyan-400/30 shadow-glow transition disabled:opacity-60 shrink-0"
             >
               <Sparkles className="w-3.5 h-3.5" />
               {demoLoading ? 'Loading Demo...' : 'Demo Investigation'}
@@ -175,7 +175,7 @@ export default function DashboardLayout({
           </div>
         </header>
 
-        <main className="flex-1 p-4 lg:p-6 max-w-7xl w-full mx-auto">{children}</main>
+        <main className="flex-1 p-3 sm:p-4 lg:p-6 max-w-7xl w-full mx-auto">{children}</main>
       </div>
     </div>
   );

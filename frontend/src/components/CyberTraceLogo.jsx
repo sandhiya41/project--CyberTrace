@@ -8,7 +8,7 @@ export default function CyberTraceLogo({ size = 'md', showTagline = false }) {
   };
 
   return (
-    <div className="flex items-center gap-3 select-none">
+    <div className="flex items-center gap-2 sm:gap-3 select-none min-w-0">
       <div
         className={`${iconSizes[size]} relative flex items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500/20 via-blue-600/20 to-violet-600/25 border border-cyan-400/40 shadow-glow`}
       >
@@ -37,7 +37,7 @@ export default function CyberTraceLogo({ size = 'md', showTagline = false }) {
           </span>
         </div>
         {showTagline && (
-          <p className="text-[11px] font-mono text-cyan-300/80 tracking-wide">
+          <p className="cybertrace-logo-tagline text-[11px] font-mono text-cyan-300/80 tracking-wide">
             Trace the Evidence. Reconstruct the Attack.
           </p>
         )}

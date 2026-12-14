@@ -127,7 +127,7 @@ export default function AttackGraphPage({ activeInvestigationId }) {
       )}
 
       <div className="grid lg:grid-cols-12 gap-5">
-        <div className="lg:col-span-8 glass-card rounded-2xl overflow-hidden h-[560px] relative border border-cyan-500/25">
+        <div className="lg:col-span-8 glass-card rounded-2xl overflow-hidden h-[420px] sm:h-[500px] lg:h-[560px] relative border border-cyan-500/25">
           {loading ? (
             <div className="h-full flex items-center justify-center text-xs text-slate-400">
               Generating attack-flow graph...
@@ -155,7 +155,7 @@ export default function AttackGraphPage({ activeInvestigationId }) {
         </div>
 
         {/* Node Detail Side Panel */}
-        <div className="lg:col-span-4 glass-card rounded-2xl p-5 h-[560px] overflow-y-auto space-y-4">
+        <div className="lg:col-span-4 glass-card rounded-2xl p-5 h-[420px] sm:h-[500px] lg:h-[560px] overflow-y-auto space-y-4">
           <h2 className="text-sm font-bold text-white border-b border-slate-800 pb-3">
             Node Evidence Inspector
           </h2>

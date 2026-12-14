@@ -14,11 +14,16 @@ class Config:
     JWT_EXPIRATION_HOURS = 12
 
     DB_PATH = BASE_DIR / 'cybertrace.db'
-    SQLALCHEMY_DATABASE_URI = os.getenv('DATABASE_URL', f'sqlite:///{DB_PATH}')
+    database_url = os.getenv('DATABASE_URL', f'sqlite:///{DB_PATH}')
+    if database_url.startswith('postgres://'):
+        database_url = database_url.replace('postgres://', 'postgresql+psycopg://', 1)
+    elif database_url.startswith('postgresql://'):
+        database_url = database_url.replace('postgresql://', 'postgresql+psycopg://', 1)
+    SQLALCHEMY_DATABASE_URI = database_url
     SQLALCHEMY_TRACK_MODIFICATIONS = False
 
-    UPLOAD_FOLDER = BASE_DIR / 'uploads'
-    REPORTS_FOLDER = PROJECT_ROOT / 'reports'
+    UPLOAD_FOLDER = Path(os.getenv('UPLOAD_FOLDER', str(BASE_DIR / 'uploads')))
+    REPORTS_FOLDER = Path(os.getenv('REPORTS_FOLDER', str(PROJECT_ROOT / 'reports')))
     DATASETS_FOLDER = PROJECT_ROOT / 'datasets'
 
     MAX_UPLOAD_MB = int(os.getenv('MAX_UPLOAD_MB', '10'))
