@@ -11,15 +11,23 @@ frontend/dist/
 
 # Environment & Secrets
 .env
+.env.*
+!.env.example
 *.env.local
 
 # Database & Runtime Evidence / Reports
-backend/*.db
+*.db
+*.sqlite
+*.sqlite3
+instance/
 backend/instance/
 backend/uploads/*
 !backend/uploads/.gitkeep
 reports/*
 !reports/.gitkeep
+
+# Temporary output
+backend-test-output*.txt
 
 # Logs & OS Files
 *.log
